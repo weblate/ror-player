@@ -205,7 +205,11 @@
         "app": "{{appName}} appli",
         "source-code": "Code source sur GitHub",
         "language": "Langage",
-        "user-manual": "Manuel de l'utilisateur"
+        "user-manual": "Manuel de l'utilisateur",
+        "colour-mode": "Mode de couleur",
+        "colour-mode-auto": "auto",
+        "colour-mode-light": "clair",
+        "colour-mode-dark": "sombre"
     },
     "example-song-player": {
         "listen": "Ecouter",
